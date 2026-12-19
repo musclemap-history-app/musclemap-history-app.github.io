@@ -10,13 +10,34 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="referrer" content="no-referrer" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
-    <title>MuscleMap History</title>
+    <meta name="apple-mobile-web-app-title" content="MuscleMapProgress" />
+    <title>MuscleMapProgress</title>
     <script type="module" crossorigin src="/assets/index-iQi6SmBs.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/charts-MMc1VNJl.js">
     <link rel="modulepreload" crossorigin href="/assets/validation-BbAgG7sM.js">
     <link rel="stylesheet" crossorigin href="/assets/index-B-USCeyA.css">
+  <style>
+@media (min-width:1061px) {
+  .sidebar .brand { font-size:16px; padding-inline:0; gap:5px }
+  .sidebar .brand img { width:27px; height:27px }
+}
+@media (min-width:1231px) {
+  .sidebar .brand { font-size:17px; gap:7px }
+}
+@media (max-width:720px) {
+  .mobilebar .brand { font-size:clamp(14px,4.6vw,20px); gap:5px }
+  .mobilebar .brand img { width:27px; height:27px }
+  .mobilebar { gap:6px }
+}
+@media (max-width:355px) {
+  .mobilebar .hevy svg { display:none }
+  .mobilebar { padding-inline:12px }
+}
+.entrance h1 { font-size:clamp(22px,6vw,31px) }
+</style>
   </head>
   <body>
     <div id="root"></div>
+    <script src="/progress-name.js"></script>
   </body>
 </html>
